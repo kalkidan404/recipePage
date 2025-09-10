@@ -1,0 +1,35 @@
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: #f5fffa;
+  background-color: #c3b1e1;
+  border-radius: 15px;
+  padding: 5px 5px 5px 5px;
+}
+h1 {
+  text-align: center;
+}
+.home {
+  background-image: url("./images/home.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.doro {
+  background-image: url("./images/doro.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.salad {
+  background-image: url("./images/salad.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.shiro {
+  background-image: url("./images/shiro.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
